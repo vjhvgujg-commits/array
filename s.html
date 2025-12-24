@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>camera</title>
+</head>
+<style>
+    body{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        background-color: #fbfafa;
+    }
+    video{
+        margin-top: 20px;
+        width: 100%;
+        height: 100%;
+        border: 2px solid #fbfafa;
+        border-radius: 8px;
+        background-color: rgb(250, 249, 249);
+        max-width: 600px;
+        max-height: 400px;
+    }
+    button{
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        background-color: #4CAF50;
+        color: white;
+        border: 2px solid black;
+        border-radius: 5px;
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+            corner-shape:round;
+    border-radius: 20px;
+    }
+    button:hover{
+        background-color: #1b8120;
+        transform: scale(1.1);
+    }
+</style>
+<body>
+    <button onclick="openCamera()">camera</button>
+    <video id="video" autoplay></video>
+    <script>
+        function openCamera(){
+            let video = document.getElementById("video");
+            navigator.mediaDevices.getUserMedia({video:true})
+            .then(function(stream){
+                video.srcObject = stream;
+            
+            })
+            .catch(function(error){
+                alert("camera access denied or not available");
+            })
+        }
+    </script>
+</body>
+</html>

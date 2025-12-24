@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slide Nav</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #3b3939;
+    height: 100vh;
+}
+
+
+.menu-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    color: white;
+    z-index: 1001;
+}
+.sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #222;
+    overflow-x: hidden;
+    transition: 0.4s;
+    padding-top: 60px;
+}
+
+
+.sidebar a {
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #444;
+}
+
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 30px;
+    cursor: pointer;
+    background-color: aliceblue;
+    corner-shape:bevel;
+    border-radius: 20px;
+}
+.h{
+    height: 190px;
+    width: 200px;
+    box-shadow: 10px 10px 10px 10px rgb(255, 255, 254);
+    background-color: rgb(27, 27, 27);
+    border-radius: 20em;
+    corner-shape:scoop;
+    display: inline-block;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<div class="menu-btn" onclick="openNav()">☰</div>
+
+
+<div id="mySidebar" class="sidebar">
+    <span class="close-btn" onclick="closeNav()">×</span>
+    <a href="./h.html">Song 1</a>
+    <a href="./l.html">Song 2</a>
+    <a href="./p.html">Song 3</a>
+    <a href="./o.html">Song 4</a>
+    <a href="./i.html">Song 5</a>
+     <a href="./b.html"> more Song</a>
+</div>
+
+
+<div class="h">
+</div>
+<div class="h"></div><div class="h"></div><div class="h"></div>
+<div class="h"></div><div class="h"></div><div class="h"></div>
+<div class="h"></div><div class="h"></div><div class="h"></div><div class="h"></div>
+<div class="h"></div><div class="h"></div><div class="h"></div><div class="h"></div>
+<div class="h"></div><div class="h"></div><div class="h"></div>
+
+
+<script>
+function openNav() {
+    document.getElementById("mySidebar").style.width = "250px";
+}
+
+function closeNav() {
+    document.getElementById("mySidebar").style.width = "0";
+}
+</script>
+
+</body>
+</html>

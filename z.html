@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Google Search Bar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f2f2f2;
+            background-color: rgb(93, 3, 3);
+        }
+
+        .search-box {
+            display: flex;
+            gap: 10px;
+        }
+
+        input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            width: 250px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 10px 15px;
+            font-size: 16px;
+            border: none;
+            background-color: #4285f4;
+            color: white;
+            border-radius: 40px;
+            cursor: pointer;
+      corner-shape:round;
+            box-shadow: 5px 5px 5px black;
+
+            
+        }
+
+        button:hover {
+            background-color: #357ae8;
+            transform: scale(1.1);
+            
+        }
+
+        #searchInput {
+            padding: 10px;
+            font-size: 16px;
+            width: 250px;
+            border: 1px solid #ccc;
+            border-radius: 40px;
+            corner-shape:round;
+            box-shadow: 5px 5px 5px black;
+        }
+        #searchInput:focus {
+            outline: none;
+            border-color: #4285f4;
+            box-shadow: 0 0 5px rgba(66, 133, 244, 0.5);
+                        color: rgb(85,2,2);
+
+        }   
+        #searchInput::placeholder {
+            color: #999;
+            font-style: italic;
+            color: transparent;
+            padding-left: 50px;
+                        background-image: url(./OIP.jpg);
+            background-clip: text;
+            -webkit-background-clip: text;
+            background-position: bottom;
+
+        }
+        #searchInput:hover{
+            background-image: url(./OIP.jpg);
+            background-size: cover;
+            color: rgb(85, 2, 2);
+            background-position: center;
+            transform: scale(1.1);
+            
+        }
+    
+    </style>
+</head>
+<body>
+    <form class="search-box" onsubmit="searchGoogle(event)">
+        <input type="text" id="searchInput" placeholder="Search for music..." required>
+        <button type="submit">Search</button>
+    </form>
+      
+
+
+
+    <script>
+         function searchGoogle(event) { 
+            let query = document.getElementById("searchInput").value;
+            let googleUrl = "https://www.google.com/search?q=" + encodeURIComponent(query);
+            window.open(googleUrl,);
+         }
+    </script>
+
+</body>
+</html>

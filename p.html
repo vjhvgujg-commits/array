@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Player</title>
+
+<style>
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #3b3939;
+}
+
+.container {
+    text-align: center;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    box-shadow: 10px 10px 5px grey;
+    animation: rr 5s infinite linear;
+}
+
+@keyframes rr {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.buttons button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    background-image: url(./download\ \(3\).jpeg);
+        corner-shape:round;
+    border-radius: 20px;
+}
+a{
+
+    text-decoration: none;
+    color: black;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <img src="./download (4).jpeg" alt="Circular Image">
+
+    
+    <div class="buttons">
+        <button onclick="mm()" class="s">Stop</button>
+        <button onclick="kk()" class="s">Start</button>
+        <button><a href="./index.html">main page</a></button>
+    </div>
+</div>
+
+<audio id="music" src="./music.mp3"></audio>
+
+<script>
+function mm() {
+    document.getElementById("music").pause();
+}
+
+function kk() {
+    document.getElementById("music").play();
+}
+</script>
+
+</body>
+</html>
